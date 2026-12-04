@@ -5,9 +5,17 @@
 I engineer production AI systems that survive real operational constraints: **deterministic agent execution**, **OAuth-hardened remote MCP servers**, **human-in-the-loop write gates**, and **quantitative eval harnesses** wired into live CRMs, ERPs, and air-gapped environments.
 
 [![Anthropic Certified](https://img.shields.io/badge/Anthropic-Claude%20Certified%20Developer-0f4c5c?style=flat-square)](https://www.credly.com/badges/91ee27ed-bbd9-4ff1-9ce0-f585a40ab16a)
+[![Engineering Blog](https://img.shields.io/badge/Blog-pratik2607.github.io-0f4c5c?style=flat-square)](https://pratik2607.github.io/)
 [![Salesforce AgentForce](https://img.shields.io/badge/Salesforce-AgentForce%20Specialist-0f4c5c?style=flat-square)](https://www.linkedin.com/in/pratikkr99)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pratikkr99-334155?style=flat-square)](https://www.linkedin.com/in/pratikkr99)
 [![Email](https://img.shields.io/badge/Email-pratikkr.e.99%40gmail.com-334155?style=flat-square)](mailto:pratikkr.e.99@gmail.com)
+
+---
+
+## Engineering Writing ([pratik2607.github.io](https://pratik2607.github.io/))
+
+- [Why LLMs Should Never Commit Database Writes: Two-Phase HMAC Proposal Gates and OAuth 2.1 Remote MCP](https://pratik2607.github.io/posts/why-llms-never-commit-writes/)
+- [280 Commits with Claude Code: Keeping a Solo Production App Coherent with CLAUDE.md, Specs, and Rubric Evals](https://pratik2607.github.io/posts/280-commits-with-claude-code/)
 
 ---
 
